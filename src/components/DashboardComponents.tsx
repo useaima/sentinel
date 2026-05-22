@@ -140,7 +140,7 @@ const LoopStage: React.FC<LoopStageProps> = ({ icon, label, sublabel, active, co
       ${active ? 'border-terminal-accent bg-terminal-accent/10 shadow-[0_0_20px_rgba(59,130,246,0.3)]' : 
         completed ? 'border-terminal-success bg-terminal-success/10' : 'border-terminal-border'}
     `}>
-      {React.cloneElement(icon as React.ReactElement, { 
+      {React.cloneElement(icon as React.ReactElement<{ className?: string }>, {
         className: `transition-colors duration-500 ${active ? 'text-terminal-accent' : completed ? 'text-terminal-success' : 'text-terminal-text'}` 
       })}
     </div>
